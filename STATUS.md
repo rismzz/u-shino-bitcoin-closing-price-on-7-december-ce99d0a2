@@ -65,8 +65,10 @@ sellers reload), dan pola (washout low + put wall).
 ## Repo — PUBLIC, terverifikasi
 
 - Repo: https://github.com/rismzz/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2
-- Commit lokal: dac13f6de6ebb51444f75674ed1bc84bb2dc623b (branch master)
-- Remote HEAD (ls-remote): dac13f6de6ebb51444f75674ed1bc84bb2dc623b — SAMA.
+- Commit lokal: 7a14e404f07121f6fb81e9e98dfcf52f8be58224 (branch master)
+- Remote HEAD (ls-remote): 7a14e404f07121f6fb81e9e98dfcf52f8be58224 — SAMA.
+  (Commit pertama dac13f6de6ebb51444f75674ed1bc84bb2dc623b, lalu
+  STATUS.md ditambahkan di 7a14e40.)
 - `git ls-files` sebelum commit: kit/ TIDAK ter-commit (0 file kit).
 - About terverifikasi via `gh repo view --json`: visibility PUBLIC,
   homepage https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2,
